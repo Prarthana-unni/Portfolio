@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Computer Science Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        slate: {
+                            950: '#0b0f19'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-sky-500/30 selection:text-sky-400">
+
+    <header class="fixed top-0 left-0 right-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-900">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="#" class="text-lg font-bold tracking-tight text-white group">
+                Prarthana K<span class="text-sky-400 group-hover:text-sky-300 transition-colors">.Portfolio</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-400">
+                <a href="#about" class="hover:text-white transition-colors">About</a>
+                <a href="#skills" class="hover:text-white transition-colors">Skills</a>
+                <a href="#projects" class="hover:text-white transition-colors">Projects</a>
+                <a href="#experience" class="hover:text-white transition-colors">Experience</a>
+                <div class="flex items-center space-x-4 border-l border-slate-800 pl-4">
+                    <a href="https://www.linkedin.com/in/prarthana-k-/" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-sky-400 transition-colors" title="LinkedIn Profile">
+                        <i data-lucide="linkedin" class="w-5 h-5"></i>
+                    </a>
+                    <a href="https://github.com/Prarthana-unni" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white transition-colors" title="GitHub Profile">
+                        <i data-lucide="github" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </nav>
+
+            <button id="menu-btn" class="md:hidden p-2 text-slate-400 hover:text-white focus:outline-none" aria-label="Toggle Menu">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-950 border-b border-slate-900 px-4 py-4 space-y-3">
+            <a href="#about" class="block text-slate-400 hover:text-white transition-colors py-2">About</a>
+            <a href="#skills" class="block text-slate-400 hover:text-white transition-colors py-2">Skills</a>
+            <a href="#projects" class="block text-slate-400 hover:text-white transition-colors py-2">Projects</a>
+            <a href="#experience" class="block text-slate-400 hover:text-white transition-colors py-2">Experience</a>
+            <div class="pt-4 border-t border-slate-900 space-y-2">
+                <a href="mailto:prarthanak072@gmail.com" class="text-slate-400 hover:text-sky-400 flex items-center gap-2 text-sm">
+                    <i data-lucide="mail" class="w-4 h-4"></i> prarthanak072@gmail.com
+                </a>
+                <a href="tel:+91 8714130496" class="text-slate-400 hover:text-sky-400 flex items-center gap-2 text-sm">
+                    <i data-lucide="phone" class="w-4 h-4"></i> +91 8714130496
+                </a>
+                <div class="flex space-x-6 pt-2">
+                    <a href="https://www.linkedin.com/in/prarthana-k-/" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-sky-400 flex items-center gap-1 text-sm">
+                        <i data-lucide="linkedin" class="w-4 h-4"></i> LinkedIn
+                    </a>
+                    <a href="https://github.com/Prarthana-unni" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white flex items-center gap-1 text-sm">
+                        <i data-lucide="github" class="w-4 h-4"></i> GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 pt-32 pb-16">
+        
+        <section id="about" class="space-y-6 md:py-8">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/20 text-sky-400 text-xs font-medium tracking-wide">
+                <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span> Open to Software Engineering Roles
+            </div>
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white max-w-4xl leading-tight">
+                Prarthana K <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-indigo-400">Computer Science Engineering Graduate</span>
+            </h1>
+            <p class="text-lg text-slate-400 max-w-3xl leading-relaxed">
+                Passionate about software engineering, Machine Learning, and emerging technologies. Hands-on experience in full-stack web architectures and Android mobile app development, with a focus on building efficient, user-centered, and innovative solutions.
+            </p>
+
+            <div class="flex flex-wrap gap-x-8 gap-y-2 pt-2 text-sm text-slate-400">
+                <a href="mailto:prarthanak072@gmail.com" class="flex items-center gap-2 hover:text-sky-400 transition-colors">
+                    <i data-lucide="mail" class="w-4 h-4 text-sky-400"></i> prarthanak072@gmail.com
+                </a>
+                <a href="tel:+918714130496" class="flex items-center gap-2 hover:text-sky-400 transition-colors">
+                    <i data-lucide="phone" class="w-4 h-4 text-sky-400"></i> +91 8714130496
+                </a>
+            </div>
+            
+            <div class="flex flex-wrap gap-4 pt-4">
+                <a href="https://www.linkedin.com/in/prarthana-k-/" target="_blank" rel="noopener noreferrer" class="bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold px-6 py-3 rounded-lg transition-all shadow-lg shadow-sky-500/15 flex items-center gap-2">
+                    <i data-lucide="linkedin" class="w-4 h-4"></i> Connect on LinkedIn
+                </a>
+                <a href="https://github.com/Prarthana-unni" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 text-white border border-slate-800 px-6 py-3 rounded-lg transition-all flex items-center gap-2">
+                    <i data-lucide="github" class="w-4 h-4"></i> Explore GitHub repositories
+                </a>
+            </div>
+        </section>
+
+        <hr class="border-slate-900 my-16">
+
+        <section id="skills" class="space-y-8 scroll-mt-24">
+            <div class="space-y-2">
+                <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-white">Technical Framework & Skills</h2>
+                <p class="text-slate-400 max-w-xl text-sm">Core systems, engineering foundations, and tools I use to design solutions.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-6 rounded-xl bg-slate-900/50 border border-slate-900 space-y-4">
+                    <div class="w-10 h-10 rounded-lg bg-sky-500/10 border border-sky-500/20 flex items-center justify-center text-sky-400">
+                        <i data-lucide="code-2"></i>
+                    </div>
+                    <h3 class="font-bold text-white tracking-wide">Languages & Frameworks</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2.5 py-1 rounded bg-slate-950 text-xs text-slate-300 border border-slate-800/60">C</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-950 text-xs text-slate-300 border border-slate-800/60">Python</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-950 text-xs text-slate-300 border border-slate-800/60">Django</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-950 text-xs text-slate-300 border border-slate-800/60">HTML & CSS</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-950 text-xs text-slate-300 border border-slate-800/60">SQL & MySQL</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-950 text-xs text-slate-300 border border-slate-800/60">Flutter</span>
+                    </div>
+                </div>
+
+                <div class="p-6 rounded-xl bg-slate-900/50 border border-slate-900 space-y-4">
+                    <div class="w-10 h-10 rounded-lg bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400">
+                        <i data-lucide="cpu"></i>
+                    </div>
+                    <h3 class="font-bold text-white tracking-wide">Systems & Intelligent Modeling</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2.5 py-1 rounded bg-slate-950 text-xs text-slate-300 border border-slate-800/60">Machine Learning</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-950 text-xs text-slate-300 border border-slate-800/60">Computer Networks</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-950 text-xs text-slate-300 border border-slate-800/60">Operating Systems</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-950 text-xs text-slate-300 border border-slate-800/60">Data Preprocessing</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-950 text-xs text-slate-300 border border-slate-800/60">Predictive Modeling</span>
+                    </div>
+                </div>
+
+                <div class="p-6 rounded-xl bg-slate-900/50 border border-slate-900 space-y-4">
+                    <div class="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <h3 class="font-bold text-white tracking-wide">Professional Aptitude</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2.5 py-1 rounded bg-slate-950 text-xs text-slate-300 border border-slate-800/60">Teamwork</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-950 text-xs text-slate-300 border border-slate-800/60">Adaptability</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-950 text-xs text-slate-300 border border-slate-800/60">Communication</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-950 text-xs text-slate-300 border border-slate-800/60">Time Management</span>
+                        <span class="px-2.5 py-1 rounded bg-slate-950 text-xs text-slate-300 border border-slate-800/60">Problem Solving</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-slate-900 my-16">
+
+        <section id="projects" class="space-y-8 scroll-mt-24">
+            <div class="space-y-2">
+                <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-white">Engineering Projects</h2>
+                <p class="text-slate-400 max-w-xl text-sm">A deep look into end-to-end projects built during my engineering program.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="p-6 rounded-xl bg-slate-900/30 border border-slate-900 flex flex-col justify-between space-y-4 hover:border-slate-800 transition-colors">
+                    <div class="space-y-3">
+                        <div class="text-xs font-semibold uppercase tracking-wider text-sky-400">Full-Stack Mobile App</div>
+                        <h3 class="text-xl font-bold text-white">Wellnest SmartCare Companion App</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Developed a full-stack elderly care platform utilizing Flutter and Django backend structures. Successfully implemented secure role-based access tokens, responsive live alerts system, dynamic caretaker real-time chat engines, and integrated intelligent computer vision packages (YOLOv3 + MOG2) for immediate user movement anomaly detection.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-2 py-0.5 rounded bg-slate-950 text-xs text-slate-400 border border-slate-900">Flutter</span>
+                        <span class="px-2 py-0.5 rounded bg-slate-950 text-xs text-slate-400 border border-slate-900">Django</span>
+                        <span class="px-2 py-0.5 rounded bg-slate-950 text-xs text-slate-400 border border-slate-900">Computer Vision</span>
+                    </div>
+                </div>
+
+                <div class="p-6 rounded-xl bg-slate-900/30 border border-slate-900 flex flex-col justify-between space-y-4 hover:border-slate-800 transition-colors">
+                    <div class="space-y-3">
+                        <div class="text-xs font-semibold uppercase tracking-wider text-indigo-400">Android Application</div>
+                        <h3 class="text-xl font-bold text-white">Real-Time Bus Tracking App</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Architected an Android application tailored for tracking transit infrastructure in real-time. Created localized route-based database search functionalities along with stop-wise automated timetable calculations. Streams active driver GPS geospatial coordinates live to connected passengers via a Firebase operational real-time socket layer.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-2 py-0.5 rounded bg-slate-950 text-xs text-slate-400 border border-slate-900">Android Development</span>
+                        <span class="px-2 py-0.5 rounded bg-slate-950 text-xs text-slate-400 border border-slate-900">Firebase Live</span>
+                        <span class="px-2 py-0.5 rounded bg-slate-950 text-xs text-slate-400 border border-slate-900">GPS Integration</span>
+                    </div>
+                </div>
+
+                <div class="p-6 rounded-xl bg-slate-900/30 border border-slate-900 flex flex-col justify-between space-y-4 hover:border-slate-800 transition-colors">
+                    <div class="space-y-3">
+                        <div class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Data Analytics & ML</div>
+                        <h3 class="text-xl font-bold text-white">Employee Attrition Prediction</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Built a multi-model predictive employee attrition pipeline analyzing industrial work parameters. Successfully applied Random Forest, Support Vector Machines (SVM), Decision Tree architectures, and K-Nearest Neighbors (KNN) paradigms complete with rigorous statistical preprocessing pipelines and intensive multi-metric system evaluation matrices.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-2 py-0.5 rounded bg-slate-950 text-xs text-slate-400 border border-slate-900">Random Forest</span>
+                        <span class="px-2 py-0.5 rounded bg-slate-950 text-xs text-slate-400 border border-slate-900">Scikit-Learn</span>
+                        <span class="px-2 py-0.5 rounded bg-slate-950 text-xs text-slate-400 border border-slate-900">Predictive AI</span>
+                    </div>
+                </div>
+
+                <div class="p-6 rounded-xl bg-slate-900/30 border border-slate-900 flex flex-col justify-between space-y-4 hover:border-slate-800 transition-colors">
+                    <div class="space-y-3">
+                        <div class="text-xs font-semibold uppercase tracking-wider text-amber-400">Web Application</div>
+                        <h3 class="text-xl font-bold text-white">Food Ordering Web App</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Designed a dynamic full-stack web application implementing robust end-to-end architectures utilizing standard frontend layouts (HTML, CSS, JavaScript) alongside a core functional PHP operational tier and MySQL relational backend databases. Orchestrated modules for multi-user session authentication, secure item cart state management, and real-time order processing pipelines.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-2 py-0.5 rounded bg-slate-950 text-xs text-slate-400 border border-slate-900">PHP & MySQL</span>
+                        <span class="px-2 py-0.5 rounded bg-slate-950 text-xs text-slate-400 border border-slate-900">Web Logic</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-slate-900 my-16">
+
+        <section id="experience" class="grid grid-cols-1 md:grid-cols-2 gap-12 scroll-mt-24">
+            
+            <div class="space-y-6">
+                <h2 class="text-2xl font-bold text-white flex items-center gap-2">
+                    <i data-lucide="briefcase" class="w-5 h-5 text-sky-400"></i> Industry Internships
+                </h2>
+                <div class="relative pl-6 border-l-2 border-slate-900 space-y-8">
+                    <div class="relative">
+                        <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-sky-500 border-4 border-slate-950"></span>
+                        <h4 class="font-bold text-white text-base">Internship Training in ML & AI</h4>
+                        <p class="text-sm text-slate-400">Technical Foundations Domain</p>
+                        <p class="text-xs text-slate-500 mt-1">Focused on predictive model development architectures using Python engineering libraries including Scikit-Learn and Pandas ecosystem wrappers. Gained professional hands-on expertise managing rigorous real-world data preprocessing pipelines, structural feature engineering, and thorough validation model evaluations.</p>
+                    </div>
+                </div>
+
+                <h2 class="text-2xl font-bold text-white flex items-center gap-2 pt-4">
+                    <i data-lucide="award" class="w-5 h-5 text-indigo-400"></i> Leadership Roles
+                </h2>
+                <div class="relative pl-6 border-l-2 border-slate-900 space-y-8">
+                    <div class="relative">
+                        <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-indigo-500 border-4 border-slate-950"></span>
+                        <div class="flex items-center justify-between text-sm">
+                            <h4 class="font-bold text-white">Design Lead</h4>
+                            <span class="text-xs text-slate-500 font-medium">2024 – 2026</span>
+                        </div>
+                        <p class="text-xs text-sky-400 font-medium mt-0.5">Department Association (MATRICS)</p>
+                        <p class="text-xs text-slate-400 mt-1">CSE Department, MES College of Engineering</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <h2 class="text-2xl font-bold text-white flex items-center gap-2">
+                    <i data-lucide="graduation-cap" class="w-5 h-5 text-emerald-400"></i> Academic Timeline
+                </h2>
+                
+                <div class="relative pl-6 border-l-2 border-slate-900 space-y-8">
+                    <div class="relative">
+                        <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-emerald-500 border-4 border-slate-950"></span>
+                        <div class="flex items-center justify-between text-sm">
+                            <h4 class="font-bold text-white">Bachelor of Technology</h4>
+                            <span class="text-xs text-slate-500 font-medium">2022 – 2026</span>
+                        </div>
+                        <p class="text-xs text-sky-400 font-medium mt-0.5">Computer Science and Engineering</p>
+                        <p class="text-xs text-slate-400 mt-1">APJ Abdul Kalam Technological University (KTU)</p>
+                        <p class="text-xs text-slate-400">MES College of Engineering, Kuttippuram</p>
+                        <div class="inline-block mt-2 px-2 py-0.5 bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs rounded font-medium">
+                            CGPA: 8.17
+                        </div>
+                    </div>
+
+                    <div class="relative">
+                        <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-slate-800 border-4 border-slate-950"></span>
+                        <div class="flex items-center justify-between text-sm">
+                            <h4 class="font-bold text-slate-300">Higher Secondary Education</h4>
+                            <span class="text-xs text-slate-500 font-medium">2020 – 2022</span>
+                        </div>
+                        <p class="text-xs text-slate-400 mt-0.5">Biology Science Core</p>
+                        <p class="text-xs text-slate-500">G H S S Maranchery</p>
+                        <div class="inline-block mt-2 px-2 py-0.5 bg-slate-800 text-slate-400 text-xs rounded border border-slate-700/60">
+                            Percentage: 94%
+                        </div>
+                    </div>
+
+                    <div class="relative">
+                        <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-slate-800 border-4 border-slate-950"></span>
+                        <div class="flex items-center justify-between text-sm">
+                            <h4 class="font-bold text-slate-300">Secondary School Leaving Certificate</h4>
+                            <span class="text-xs text-slate-500 font-medium">2020</span>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-0.5">Vijayamatha English Medium High School</p>
+                        <div class="inline-block mt-2 px-2 py-0.5 bg-slate-800 text-slate-400 text-xs rounded border border-slate-700/60">
+                            Percentage: 100%
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-slate-900 mt-24 bg-slate-950">
+        <div class="max-w-5xl mx-auto px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+            <p>&copy; 2026 Engineering Portfolio. Built using HTML & Tailwind CSS architecture.</p>
+            <div class="flex space-x-6">
+                <a href="mailto:prarthanak072@gmail.com" class="hover:text-sky-400 transition-colors flex items-center gap-1">
+                    <i data-lucide="mail" class="w-3.5 h-3.5"></i> Email
+                </a>
+                <a href="https://www.linkedin.com/in/prarthana-k-/" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition-colors flex items-center gap-1">
+                    <i data-lucide="linkedin" class="w-3.5 h-3.5"></i> LinkedIn
+                </a>
+                <a href="https://github.com/Prarthana-unni" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors flex items-center gap-1">
+                    <i data-lucide="github" class="w-3.5 h-3.5"></i> GitHub
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
